@@ -196,8 +196,8 @@ ENABLE_AUTO_REPLY = false
 
 [[d1_databases]]
 binding = "DB"
-database_name = "xxx"
-database_id = "xxx"
+database_name = "temp_email"
+database_id = "292a68bb-2206-48ad-8b23-3f500c09ee62"
 
 # Workers AI binding (required for AI email extraction)
 # [ai]
@@ -206,7 +206,7 @@ database_id = "xxx"
 # kv config for send email verification code
 # [[kv_namespaces]]
 # binding = "KV"
-# id = "xxxx"
+# id = "67b7a7cc8d774e98bec2bd1057514eaa"
 
 # ratelimit config for /api/new_address
 # [[unsafe.bindings]]
